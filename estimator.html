@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roof Estimator | Tuli Timber &amp; Truss</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="index.html" class="logo">Tuli Timber<span>Roofing &amp; Structural Yard</span></a>
+      <ul class="nav" id="mainNav">
+        <li><a href="index.html">Yard</a></li>
+        <li><a href="catalog.html">Stock &amp; Rates</a></li>
+        <li><a href="estimator.html" class="active">Roof Estimator</a></li>
+        <li><a href="deliveries.html">Deliveries</a></li>
+        <li><a href="order.html">Order List</a></li>
+      </ul>
+      <button id="navToggle" class="nav-toggle">Menu</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Roof Sheet &amp; Purlin Estimator</h1>
+      <p>Quick ballpark count for a standard gable roof before sending your plan.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid-2">
+      <form id="roofCalcForm" class="form-stack">
+        <div class="field">
+          <label for="len">Building Length (metres)</label>
+          <input type="number" id="len" value="12" min="3" max="60" step="0.5" required>
+        </div>
+        <div class="field">
+          <label for="wid">Building Width / Span (metres)</label>
+          <input type="number" id="wid" value="8" min="3" max="24" step="0.5" required>
+        </div>
+        <div class="field">
+          <label for="profile">Sheet Profile</label>
+          <select id="profile">
+            <option value="IBR">IBR 0.47mm (686mm cover)</option>
+            <option value="Corrugated">Corrugated 0.47mm (610mm cover)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-accent">Calculate Materials</button>
+      </form>
+
+      <div class="result-panel">
+        <h3>Estimated Takeoff</h3>
+        <div class="row"><span>Roof Area (+15% pitch)</span><strong id="outArea">111 m²</strong></div>
+        <div class="row"><span>Sheets Needed</span><strong id="outSheets">35 × 4.4m (IBR)</strong></div>
+        <div class="row"><span>Purlins Needed</span><strong id="outPurlins">16 × 6.0m (50×76mm)</strong></div>
+        <div class="row"><span>Sheet Estimate</span><strong id="outEst">~P13,552</strong></div>
+        <div style="margin-top:20px;">
+          <a id="estWaBtn" href="https://wa.me/26772706831?text=Tuli%20Timber%20Roof%20Estimate" target="_blank" class="btn btn-accent">Send Count to WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-base">
+        <span>&copy; 2026 Tuli Timber &amp; Truss</span>
+        <span>WhatsApp: +267 72 706 831</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
